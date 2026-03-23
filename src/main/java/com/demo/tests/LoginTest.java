@@ -14,7 +14,7 @@ public class LoginTest extends BaseTest {
         login.clickLoginLink();
         login.enterEmail("Demo1990@demo.com");
         login.enterPassword("Test@123");
-        login.clickLogin();
+        login.clickLogin(); //test
 
         Assert.assertTrue(login.isLoggedIn(), "Login failed!");
     }
